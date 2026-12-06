@@ -23,7 +23,7 @@ var API="https://script.google.com/macros/s/AKfycbzjt-QaVRlwRmTV0aS_d_UQ06pJc77N
 function go(){var r=document.getElementById("r"),b=document.querySelector(".go");
 r.style.display="block";r.className="";r.textContent="Consultando...";b.disabled=true;
 var c=document.getElementById("c").value,d=document.getElementById("d").value;
-fetch(API+"?c="+encodeURIComponent(c)+"&d="+encodeURIComponent(d)).then(function(x){return x.json()}).then(function(x){
+fetch(API+"?k="+encodeURIComponent(c)+"&d="+encodeURIComponent(d)).then(function(x){return x.json()}).then(function(x){
 if(!x.ok){r.className="no";r.textContent=x.msg;}
 else if(x.habil){r.className="ok";r.textContent="SOCIO H\u00c1BIL \u2714";}
 else{r.className="no";r.textContent="NO FIGURA COMO H\u00c1BIL \u2716";}
